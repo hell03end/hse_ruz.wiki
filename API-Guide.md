@@ -5,19 +5,19 @@ Full list of RUZ HSE API methods with short description.
 Currently there are 2 versions of RUZ API and not all endpoints support `v2`.
 
 Possible endpoints (not all of them works with `v2`):
-* [x] [`personLessons`](#PersonLessons) - return classes schedule
-* [ ] [`groups`](#Groups) - return list of groups
-* [ ] [`staffOfGroup`](#StaffOfGroup) - return list of students in group
-* [ ] [`streams`](#Streams) - return list of study streams
-* [ ] [`staffOfStreams`](#StaffOfStreams) - return list of the groups on study stream
-* [ ] [`lecturers`](#Lecturers) - return list of teachers
-* [ ] [`auditoriums`](#Auditoriums) - return list of auditoriums
-* [ ] [`typeOfAuditoriums`](#TypeOfAuditoriums) - return list of auditoriums' types
-* [ ] [`kindOfWorks`](#KindOfWorks) - return list of classes' types
-* [ ] [`buildings`](#Buildings) - return list of buildings
-* [ ] [`faculties`](#Faculties) - return list of learning programs (faculties)
-* [ ] [`chairs`](#Chairs) - return list of departments
-* [ ] [`subGroups`](#SubGroups) - return list of subgroups
+* [x] [`personLessons`](#personlessons) - return classes schedule
+* [ ] [`groups`](#groups) - return list of groups
+* [ ] [`staffOfGroup`](#staffofgroup) - return list of students in group
+* [ ] [`streams`](#streams) - return list of study streams
+* [ ] [`staffOfStreams`](#staffofstreams) - return list of the groups on study stream
+* [ ] [`lecturers`](#lecturers) - return list of teachers
+* [ ] [`auditoriums`](#auditoriums) - return list of auditoriums
+* [ ] [`typeOfAuditoriums`](#typeofauditoriums) - return list of auditoriums' types
+* [ ] [`kindOfWorks`](#kindofworks) - return list of classes' types
+* [ ] [`buildings`](#buildings) - return list of buildings
+* [ ] [`faculties`](#faculties) - return list of learning programs (faculties)
+* [ ] [`chairs`](#chairs) - return list of departments
+* [ ] [`subGroups`](#subgroups) - return list of subgroups
 
 #### PersonLessons
 Input params:
