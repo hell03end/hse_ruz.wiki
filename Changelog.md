@@ -1,5 +1,9 @@
 # Version History
 
+##### v0.2.2
+    * add check_email method
+    * add EMAIL_DOMAINS to utils
+
 ##### v0.2.1
     * reveal RUZ API URL
 
