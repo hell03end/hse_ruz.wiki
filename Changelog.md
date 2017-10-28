@@ -1,5 +1,11 @@
 # Version History
 
+##### v1.1.0
+    * change URL for API v2
+
+##### v1.0.1
+    * automatically choose receiver type for lecturer_id in person_lessons (and aliases)
+
 ##### v1.0.0
     * automatically choose receiver type from email
     * fix optional params passing
