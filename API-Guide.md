@@ -29,7 +29,7 @@ Input params:
 * `auditoriumOid` - ID of auditorium
 * `studentOid` - ID of student
 * `email` - e-mail on hse.ru (edu.hse.ru for students)
-* `UNS`
+<!-- * `UNS` -->
 
 *One of the followed required: `lecturerOid`, `groupOid`, `auditoriumOid`, `studentOid`, `email`*
 
@@ -63,7 +63,7 @@ Response:
 #### Groups
 Input params:
 * `facultyOid` - course ID
-* `findText` - text to find
+<!-- * `findText` - text to find -->
 
 <!--
 Response:
@@ -85,7 +85,7 @@ Response:
 #### StaffOfGroup
 Input params:
 * `groupOid` - group' ID, required
-* `findText` - text to find
+<!-- * `findText` - text to find -->
 
 <!--
 Response:
@@ -99,8 +99,10 @@ Response:
 -->
 
 #### Streams
+<!-- 
 Input params:
 * `findText` - text to find
+-->
 
 <!--
 Response:
@@ -137,7 +139,7 @@ Response:
 #### Lecturers
 Input params:
 * `chairOid` - ID of department
-* `findText` - text to find
+<!-- * `findText` - text to find -->
 
 <!--
 Response:
@@ -155,7 +157,7 @@ Response:
 #### Auditoriums
 Input params:
 * `buildingOid` - ID of building
-* `findText` - text to find
+<!-- * `findText` - text to find -->
 
 <!--
 Response:
@@ -201,8 +203,10 @@ Response:
 -->
 
 #### Buildings
+<!-- 
 Input params:
 - `findText` - text to find
+-->
 
 <!--
 Response:
@@ -217,8 +221,10 @@ Response:
 -->
 
 #### Faculties
+<!-- 
 Input params:
 * `findText` - text to find
+-->
 
 <!--
 Response:
@@ -236,7 +242,7 @@ Response:
 #### Chairs
 Input params:
 * `facultyOid` - ID of course (learning program)
-* `findText` - text to find
+<!-- * `findText` - text to find -->
 
 <!--
 Response:
@@ -253,8 +259,10 @@ Response:
 -->
 
 #### SubGroups
+<!-- 
 Input params:
 * `findText` - text to find
+-->
 
 <!--
 Response:
