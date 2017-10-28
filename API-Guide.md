@@ -24,7 +24,7 @@ Input params:
 * `fromDate` - start of the period YYYY.MM.DD, required
 * `toDate` - end of the period YYYY.MM.DD, required
 * `receiverType` - type of the schedule (1/2/3 for teacher/auditorium/student)
-* `groupOid` - ID of group
+<!-- * `groupOid` - ID of group -->
 * `lecturerOid` - ID of teacher
 * `auditoriumOid` - ID of auditorium
 * `studentOid` - ID of student
