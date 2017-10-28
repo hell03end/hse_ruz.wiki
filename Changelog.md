@@ -1,5 +1,19 @@
 # Version History
 
+##### v1.0.0
+    * automatically choose receiver type from email
+    * fix optional params passing
+    * improve docs
+    * add online email verification
+    * add person_lessons method for schedule (as in API)
+    * add is_student method to detect students from email address
+    * add ok method to check internet connection
+    * make verify_email method public
+    * explicitly declare params for main API methods (not aliases)
+    * remove redundant "find_text" param
+    * add CamelCase aliases for methods and params
+    * a lot of other improvements
+
 ##### v0.2.2
     * add check_email method
     * add EMAIL_DOMAINS to utils
