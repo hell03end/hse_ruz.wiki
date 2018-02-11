@@ -1,5 +1,17 @@
 # Version History
 
+##### v2.0.0
+    * simplify api usage by removing `RUZ` class
+    * add `find_by_string` method for simple search
+    * add `reset_cache` key for cached values
+    * update logging
+    * update decorators
+    * major refactoring
+    * remove `staff_of_streams` method
+    * remove CamelCase notation support
+    * remove support of python < 3.5
+    * other fixes and improvements
+
 ##### v1.1.0
     * change URL for API v2
 
