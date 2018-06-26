@@ -1,5 +1,11 @@
 # Version History
 
+##### v2.1.2
+* env var `HSE_RUZ_ENABLE_LOGGING` -> `HSE_RUZ_ENABLE_VERBOSE_LOGGING`
+* add `ruz.utils.split_schedule_by_days`
+* add `date` optional param to `ruz.utils.get_formated_date` to be able to set specific date
+* remove `ruz.logging`: move `@log` to `ruz.utils`
+
 ##### v2.1.1
 * remove `USE_NONE_SAFE_VALUES` env var
 
