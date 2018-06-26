@@ -1,5 +1,17 @@
 # Version History
 
+##### v2.1.1
+* remove `USE_NONE_SAFE_VALUES` env var
+
+##### v2.1.0
+* update response schema
+* use only debug level in logging
+* `ruz.main` -> `ruz.api` 
+* move non-api methods to utils
+* reduce imports in `__init__`
+* add `ENABLE_LOGGING` env var
+* simplify logging
+
 ##### v2.0.0
     * simplify api usage by removing `RUZ` class
     * add `find_by_string` method for simple search
